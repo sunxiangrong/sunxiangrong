@@ -38,6 +38,7 @@ My research uses **sheep** as a primary model organism, with cross-species valid
 | :--- | :--- | :---: |
 | **[`BioMultiOmics-Toolkit`](https://github.com/sunxiangrong/BioMultiOmics-Toolkit)** | Data-processing pipelines (WGS, RNA-seq/scRNA-seq preprocessing, GWAS and meta-analysis), maintained multi-omics methods for trait interpretation (12 method groups, including the SheepGTEx TWAS module), **12 Colab-ready plotting and analysis notebooks**, and project workflow maps for SheepGTEx, SheepEpimap and SheepCA. | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/sunxiangrong/BioMultiOmics-Toolkit/blob/main/02_interactive_notebooks/01_shared_plotting_templates/06_gwas_bulk_ieqtl_joint_locus_plot.ipynb) |
 | **[`SheepCellAtlas`](https://github.com/sunxiangrong/SheepCellAtlas)** | Public genetics codebase for `SheepCA`: cell-type interaction eQTL (`DWLS` + `OmiGA`), `scPagwas` cell–trait mapping, and cross-species disease analysis. | [Explore Repo](https://github.com/sunxiangrong/SheepCellAtlas) |
+| **[`bio-plotting`](https://github.com/sunxiangrong/bio-plotting)** | Structured catalog of 28 publication figure types (`POP` / `QTL` / `SC` / `ML`), pre-publication statistical QA checklists, and CLI search helper across multi-omics studies. | [Explore Repo](https://github.com/sunxiangrong/bio-plotting) |
 
 ---
 
