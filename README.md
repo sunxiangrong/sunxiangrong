@@ -1,4 +1,4 @@
-# Xiangrong Sun (孙祥荣)
+# Xiangrong Sun
 
 **Computational Biology & Statistical Genetics PhD Candidate**  
 Chinese Academy of Agricultural Sciences (CAAS) & University College Dublin (UCD) Joint PhD Programme · Dublin, Ireland  
