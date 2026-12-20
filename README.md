@@ -4,7 +4,7 @@
 Chinese Academy of Agricultural Sciences (CAAS) & University College Dublin (UCD) Joint PhD Programme · Dublin, Ireland  
 
 [![Academic Website](https://img.shields.io/badge/Academic_Website-sunxiangrong.github.io-17324D?style=flat-square)](https://sunxiangrong.github.io)
-[![Email](https://img.shields.io/badge/Email-sxr3339856719%40gmail.com-087E8B?style=flat-square)](mailto:sxr3339856719@gmail.com)
+[![UCD Email](https://img.shields.io/badge/UCD_Email-xiangrong.sun%40ucdconnect.ie-087E8B?style=flat-square)](mailto:xiangrong.sun@ucdconnect.ie)
 [![Colab Demos](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/sunxiangrong/BioMultiOmics-Toolkit/blob/main/02_interactive_notebooks/01_shared_plotting_templates/06_gwas_bulk_ieqtl_joint_locus_plot.ipynb)
 
 ---
@@ -48,4 +48,4 @@ Centered on **sheep** as a primary model organism, my research connects large-sc
 
 ---
 
-**Website**: [https://sunxiangrong.github.io](https://sunxiangrong.github.io) · **Email**: `sxr3339856719@gmail.com`
+**Website**: [https://sunxiangrong.github.io](https://sunxiangrong.github.io) · **Email**: `xiangrong.sun@ucdconnect.ie` / `sxr3339856719@gmail.com`
