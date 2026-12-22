@@ -5,7 +5,7 @@ Chinese Academy of Agricultural Sciences (CAAS) & University College Dublin (UCD
 
 [![Academic Website](https://img.shields.io/badge/Academic_Website-sunxiangrong.github.io-17324D?style=flat-square)](https://sunxiangrong.github.io)
 [![UCD Email](https://img.shields.io/badge/UCD_Email-xiangrong.sun%40ucdconnect.ie-087E8B?style=flat-square)](mailto:xiangrong.sun@ucdconnect.ie)
-**Location:** Dublin, Ireland · **Website:** [sunxiangrong.github.io](https://sunxiangrong.github.io) · **Email:** [xiangrong.sun@ucdconnect.ie](mailto:xiangrong.sun@ucdconnect.ie) · **GitHub:** [github.com/sunxiangrong](https://github.com/sunxiangrong)
+**Location:** Dublin, Ireland · **Website:** [sunxiangrong.github.io](https://sunxiangrong.github.io) · **Email:** [xiangrong.sun@ucdconnect.ie](mailto:xiangrong.sun@ucdconnect.ie) · **GitHub:** [github.com/sunxiangrong](https://github.com/sunxiangrong) · **ORCID:** [0009-0004-0546-1305](https://orcid.org/0009-0004-0546-1305) · **Google Scholar:** [Profile](https://scholar.google.com/citations?user=071B2qAAAAAJ)
 
 [![Colab Demos](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/sunxiangrong/BioMultiOmics-Toolkit/blob/main/02_interactive_notebooks/01_shared_plotting_templates/06_gwas_bulk_ieqtl_joint_locus_plot.ipynb)
 
@@ -16,7 +16,7 @@ Chinese Academy of Agricultural Sciences (CAAS) & University College Dublin (UCD
 My research uses **sheep** as a primary model organism, with cross-species validation in cattle and humans. It has three parts:
 
 1. **Regulatory atlases** — population-scale resources for sheep gene regulation: multi-tissue molecular QTLs (`SheepGTEx`: 2,816 sheep, 51 tissues, 7 molQTL modalities), epigenomic annotation (`SheepEpimap`: 43 tissues, 516 profiles) and a single-cell atlas (`SheepCA`: 1.46M cells, 42 tissues, 129 cell types), with the analysis code maintained as reusable public tools.
-2. **Multi-omics methods and applications** — maintaining and applying the methods that connect these atlases to complex traits, including GWAS–molQTL colocalisation, TWAS, heritability enrichment and cell-type trait mapping (cell-type interaction eQTLs, `ieQTL`; `scPagwas`). A current application is the interpretation of Australian sheep GWAS with the sheep multi-omics resources during a Feb–May 2027 (~3 months) visiting research stay at Agriculture Victoria (DEECA), Australia.
+2. **Multi-omics methods and applications** — maintaining and applying the methods that connect these atlases to complex traits, including GWAS–molQTL colocalisation, TWAS, heritability enrichment and cell-type trait mapping (cell-type interaction eQTLs, `ieQTL`; `scPagwas`). In a parallel cattle tuberculosis GWAS project, I use `CellGemma` for in silico perturbation of prioritised candidate genes. A current application is the interpretation of Australian sheep GWAS with the sheep multi-omics resources during a Feb–May 2027 (~3 months) visiting research stay at Agriculture Victoria (DEECA), Australia.
 3. **Multi-omics & prior-guided modelling** — developing in parallel towards (a) **biology-informed prior models** built on the sheep regulatory atlases above and (b) **statistical/prior-based foundation models** (e.g., `TabPFN`), building on earlier exposure to pathway-guided models (`P-Net`, `PASNet`, `TOSICA`).
 
 ![Representative multi-omics outputs](assets/toolkit_showcase.png)
